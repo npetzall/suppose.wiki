@@ -1,6 +1,5 @@
 ## Tech Stack:
 Node.js  
-connect: https://www.npmjs.com/package/connect  
 Socket.io: https://www.npmjs.com/package/socket.io http://socket.io/  
 serve-static: https://www.npmjs.com/package/serve-static  
 Ember.js  
